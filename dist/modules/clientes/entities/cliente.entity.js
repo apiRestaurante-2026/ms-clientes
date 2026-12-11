@@ -9,40 +9,32 @@ var __metadata = (this && this.__metadata) || function (k, v) {
     if (typeof Reflect === "object" && typeof Reflect.metadata === "function") return Reflect.metadata(k, v);
 };
 Object.defineProperty(exports, "__esModule", { value: true });
-exports.ClienteEntity = void 0;
+exports.Cliente = void 0;
 const typeorm_1 = require("typeorm");
-let ClienteEntity = class ClienteEntity {
+let Cliente = class Cliente {
 };
-exports.ClienteEntity = ClienteEntity;
+exports.Cliente = Cliente;
 __decorate([
     (0, typeorm_1.PrimaryGeneratedColumn)(),
     __metadata("design:type", Number)
-], ClienteEntity.prototype, "id", void 0);
+], Cliente.prototype, "id", void 0);
 __decorate([
-    (0, typeorm_1.Column)({ type: 'varchar', length: 120 }),
+    (0, typeorm_1.Column)({ type: 'varchar', length: 255 }),
     __metadata("design:type", String)
-], ClienteEntity.prototype, "nombre", void 0);
+], Cliente.prototype, "nombre", void 0);
 __decorate([
-    (0, typeorm_1.Column)({ type: 'varchar', length: 150, unique: true, nullable: true }),
+    (0, typeorm_1.Column)({ type: 'varchar', length: 255, nullable: true, unique: true }),
     __metadata("design:type", String)
-], ClienteEntity.prototype, "email", void 0);
+], Cliente.prototype, "email", void 0);
 __decorate([
-    (0, typeorm_1.Column)({ type: 'varchar', length: 30, nullable: true }),
+    (0, typeorm_1.Column)({ type: 'varchar', length: 50, nullable: true }),
     __metadata("design:type", String)
-], ClienteEntity.prototype, "telefono", void 0);
+], Cliente.prototype, "telefono", void 0);
 __decorate([
     (0, typeorm_1.Column)({ type: 'text', nullable: true }),
     __metadata("design:type", String)
-], ClienteEntity.prototype, "notas", void 0);
-__decorate([
-    (0, typeorm_1.Column)({ type: 'int', default: 0 }),
-    __metadata("design:type", Number)
-], ClienteEntity.prototype, "puntos", void 0);
-__decorate([
-    (0, typeorm_1.CreateDateColumn)({ name: 'creado_en' }),
-    __metadata("design:type", Date)
-], ClienteEntity.prototype, "creado_en", void 0);
-exports.ClienteEntity = ClienteEntity = __decorate([
+], Cliente.prototype, "notas", void 0);
+exports.Cliente = Cliente = __decorate([
     (0, typeorm_1.Entity)('clients')
-], ClienteEntity);
+], Cliente);
 //# sourceMappingURL=cliente.entity.js.map
